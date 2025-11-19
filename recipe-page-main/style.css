@@ -1,0 +1,208 @@
+/* styles.css */
+
+:root {
+  --bg: hsl(30, 54%, 95%);
+  --card-bg: hsl(0, 0%, 100%);
+  --text: hsl(30, 10%, 20%);
+  --muted: hsl(30, 10%, 40%);
+  --accent: hsl(332, 51%, 32%);
+  --heading: hsl(14, 45%, 36%);
+  --divider: hsl(30, 18%, 87%);
+  --list-marker: hsl(332, 51%, 32%);
+  --table-key: hsl(30, 10%, 32%);
+  --table-val: hsl(14, 45%, 36%);
+
+    --White: hsl(0, 0%, 100%);
+    --Stone: hsl(30, 54%, 90%);
+    --Stone: hsl(30, 18%, 87%);
+    --Stone: hsl(30, 10%, 34%);
+    --Stone: hsl(24, 5%, 18%);
+    --Brown: hsl(14, 45%, 36%);
+    --Rose: hsl(332, 51%, 32%);
+    --Rose: hsl(330, 100%, 98%);
+    }
+
+    *,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: 1rem;
+  max-width: 700px;
+  overflow: hidden;
+  padding: 1.5rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.hero img {
+  width: 100%;
+  display: block;
+  border-radius: .8rem;
+}
+
+.content {
+  padding: .5rem;
+}
+
+.title-block {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-family: "Young Serif", serif;
+  font-size: 1.5rem;
+  color: var(--Stone);
+  margin-bottom: 1rem;
+  text-align: left;
+  margin-top: .8rem;
+}
+
+.subtitle {
+  font-size: .7rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.prep-time {
+  background-color: var(--Rose);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.section-heading {
+  font-family: "Young Serif", serif;
+  font-size: 1rem;
+  color: var(--heading);
+  margin-bottom: 1rem;
+}
+
+.section-heading.small {
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.dot-list,
+.check-list,
+.step-list {
+  list-style: none;
+  padding-left: 1.5rem;
+  font-size: 0.7rem;
+}
+
+.dot-list li,
+.check-list li,
+.step-list li {
+  padding-left: 1.5rem;
+  position: relative;
+  margin-bottom: 0.5rem;
+}
+
+.dot-list li::before,
+.check-list li::before {
+  content: "•";
+  color: var(--list-marker);
+  font-size: 0.9rem;
+  position: absolute;
+  left: 0;
+  top: 0.1rem;
+}
+
+.check-list li::before {
+  content: "✓";
+  font-size: 0.5rem;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--divider);
+  margin: 2rem 0;
+}
+
+.step-list {
+  counter-reset: step;
+}
+
+.step-list li {
+  counter-increment: step;
+  padding-left: 2.5rem;
+}
+
+.step-list li::before {
+  content: counter(step) ".";
+  color: var(--list-marker);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.step-title {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.nutrition .note {
+  margin-bottom: 1rem;
+  font-size: 0.6rem;
+}
+
+.table {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--divider);
+  font-size: 0.7rem;
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.cell.key {
+  color: var(--table-key);
+}
+
+.cell.val {
+  color: var(--table-val);
+  font-weight: bold;
+}
+
+.attribution {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.6rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.attribution a {
+  color: var(--accent);
+}

@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Teal: hsl(179, 62%, 43%);
+    --Green: hsl(71, 73%, 54%);
+    --Teal-light: rgb(63, 201, 199);
+    --Gray: hsl(218, 22%, 67%);
+    --white: hsl(0, 0%, 100%);
+}
+body{
+    Font-size: 16px
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* gap: 1.25rem; */
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+.box:first-child{
+        background: var(--white)
+    } 
+    .box:first-child h1{
+        margin-top: 1.5rem;
+        font-size: 1.5rem;
+        color: var(--Teal);
+        margin-bottom: .9rem;
+    }
+    .box:first-child h2{
+        font-size: 1.2rem;
+        color: var(--Green);
+        margin-bottom: .7rem;
+    }
+    .box:first-child p{
+        color: var(--Gray);
+        font-size: .8rem;
+    }
+    .box:nth-child(2){
+        background: var(--Teal);
+    }
+    .box:nth-child(2) h4{
+        margin-top: 1.5rem;
+        color: var(--white);
+        margin-bottom: .7rem;
+    }
+    .box:nth-child(2) .dollar{
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: .7rem;
+        color: var(--white);
+    }
+    .box:nth-child(2) .dollar span{
+        color: var(--Teals);
+        font-weight: lighter;
+        font-size: .9rem;
+    }
+    .box:nth-child(2) p{
+        font-size: 1rem;
+        font-weight: lighter;
+        margin-bottom: .7rem;
+        color: var(--white);   
+    }
+    button{
+        color: var(--white);
+        background: var(--Green);
+        padding: .6rem;
+        outline: 0;
+        border: 0;
+        border-radius: .3rem;
+        width: 13rem;
+        font-size: 1rem;
+        transition: all .3s ease;
+    }
+    button:hover{
+        background-color: var(--Teal-light);
+        color: var(--white);
+        cursor: pointer;
+    }
+    .box:last-child{
+        background: var(--Teal-light);
+    }
+    .box:last-child h4{
+        margin-top: 1.5rem;
+        color: var(--white);
+        margin-bottom: .7rem;
+    }
+    .box:last-child p{
+        color: var(--white);
+        font-size: 1rem;
+        line-height: 1.5rem;
+        font-weight: lighter;
+    }
+
+.box {
+    background-color: #f4f4f4;
+    padding: 1.25rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+.attribution{
+    text-align: center;
+    margin-top: 5rem;
+    color: var(--Teal);
+}
+.attribution a{
+    transition: all ease .3s;
+    /* text-decoration: none; */
+    color: var(--Teal);
+}
+.attribution a:hover{
+    color: var(--Green);
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .box:first-child{
+        grid-column: span 2;
+    } 
+     .box:nth-child(2){
+        grid-column: span 1;
+         border-bottom-radius: 0.5rem;
+    }
+    .box:last-child{
+        grid-column: span 1;
+         border-bottom-radius: 0.5rem;
+    }
+}
+@media (max-width: 425px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .box:nth-child(2){
+        grid-column: span 2;
+        
+    }
+    .box:last-child{
+      grid-column: span 2;
+
+    }
+}
+
+
